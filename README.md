@@ -1,16 +1,16 @@
-## Hi there 👋
+### Reet Sharma
 
-<!--
-**exho-rose/exho-rose** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security Engineer at Star Health Allied Insurance, Pune. I spend most of my time breaking web apps, APIs, and Android apps on purpose, then trying to make sure the fixes actually stick in CI/CD instead of living in a spreadsheet somewhere.
 
-Here are some ideas to get you started:
+Currently focused on:
+- Wiring security scanning (SAST/SCA) directly into pipelines instead of bolting it on after release
+- API and business-logic testing — the stuff automated scanners tend to miss
+- Poking at LLM/AI security as it starts showing up in more of our stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What's in this profile:**
+- [`apisec-scanner`](https://github.com/exho-rose/apisec-scanner) — a CLI tool for catching common OWASP API Top 10 misconfigurations (missing security headers, CORS wildcards, JWT `alg:none`, missing rate limiting) before an app ships
+- [`secure-cicd-pipeline`](https://github.com/exho-rose/secure-cicd-pipeline) — a GitHub Actions template that gates PRs on Semgrep, Trivy, and Gitleaks findings, with severity thresholds instead of "scan and ignore"
+
+Stack I work in most: Python, Bash, Burp Suite, GitLab CI/Jenkins, AWS/Azure/GCP, Docker/Kubernetes.
+
+Reach me: s.reetify@gmail.com · [LinkedIn](https://www.linkedin.com/in/exho-rose/)
